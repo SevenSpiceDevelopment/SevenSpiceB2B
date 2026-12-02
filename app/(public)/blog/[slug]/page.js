@@ -258,7 +258,7 @@ export default async function BlogPostPage({ params }) {
       {/* Featured Image Frame */}
       {post.featured_image && (
         <div className="max-w-4xl mx-auto px-margin-mobile -mt-6 md:-mt-8 relative z-10">
-          <div className="relative h-[260px] sm:h-[340px] md:h-[440px] rounded-lg border border-on-surface/10 overflow-hidden shadow-md bg-surface-container">
+          <div className="relative w-full aspect-[16/9] rounded-lg border border-on-surface/10 overflow-hidden shadow-md bg-surface-container">
             <Image
               src={post.featured_image}
               alt={post.title || "Featured image"}
@@ -266,7 +266,7 @@ export default async function BlogPostPage({ params }) {
               priority
               sizes="(max-width: 1024px) 100vw, 896px"
               quality={90}
-              className="object-cover"
+              className="object-contain"
             />
           </div>
         </div>
