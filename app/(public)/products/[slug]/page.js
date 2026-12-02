@@ -101,8 +101,8 @@ export default async function ProductDetailPage({ params }) {
 
   const relatedProducts = translateProducts(rawRelated, locale).slice(0, 3);
   const salesEmail = settings?.business_email || "sales@thesevenspice.com";
-  const businessPhone = settings?.business_phone || "+92 3286828006";
-  const whatsappNumber = settings?.whatsapp_number || "+923286828006";
+  const businessPhone = settings?.business_phone || "+92 3034838364";
+  const whatsappNumber = settings?.whatsapp_number || "+923034838364";
   const cleanWhatsApp = whatsappNumber.replace(/[^0-9]/g, "");
   const waProductUrl = `https://wa.me/${cleanWhatsApp}?text=${encodeURIComponent(`Hello Seven Spice, I would like to inquire about wholesale bulk ${product.name}.`)}`;
 

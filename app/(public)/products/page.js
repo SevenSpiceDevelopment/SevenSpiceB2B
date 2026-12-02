@@ -5,8 +5,11 @@ import { cookies } from "next/headers";
 import { t, translateProducts } from "@/lib/translations";
 
 export const metadata = {
-  title: "B2B Products Catalog - Direct Wholesale Spices & Herbs",
-  description: "Browse our dynamic B2B catalog of premium spices, herbs, powders, and customized blends. Secure packaging specs, laboratory audits, and request instant commercial margin quotes."
+  title: "Wholesale Spice Catalog - Bulk Pakistani Spices, Herbs & Pink Salt",
+  description: "Browse export-grade bulk turmeric powder, garlic powder, dehydrated Kasuri methi leaves, and Himalayan pink salt with verified B2B specifications and MOQs.",
+  alternates: {
+    canonical: "/products"
+  }
 };
 
 export const dynamic = "force-dynamic";

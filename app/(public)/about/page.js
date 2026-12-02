@@ -8,7 +8,10 @@ import ProcessTimeline from "@/components/ProcessTimeline";
 
 export const metadata = {
   title: "About Seven Spice | Global Export & B2B Supply",
-  description: "Learn about SevenSpice's history, international bulk supply networks, strict processing facilities, and commitment to global export standards."
+  description: "Learn about SevenSpice's history, international bulk supply networks, strict processing facilities, and commitment to global export standards.",
+  alternates: {
+    canonical: "/about"
+  }
 };
 
 export default function AboutPage() {

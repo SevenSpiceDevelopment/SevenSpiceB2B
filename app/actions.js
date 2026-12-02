@@ -6,7 +6,8 @@ import bcrypt from "bcryptjs";
 import { 
   saveProduct, deleteProduct, batchSaveProducts, getProductById,
   saveCollection, deleteCollection,
-  saveBlogPost, deleteBlogPost, 
+  saveBlogPost, deleteBlogPost,
+  saveBlogMessage, updateBlogMessageStatus,
   saveInquiry, updateInquiryStatus, 
   saveQuoteRequest, updateQuoteRequestStatus, 
   getSiteSettingsFresh, saveSiteSettings,
@@ -108,6 +109,38 @@ export async function submitQuoteRequest(prevState, formData) {
   } catch (err) {
     console.error("Error submitting quote request:", err);
     return { success: false, error: "An unexpected error occurred. Please try again." };
+  }
+}
+
+// Submit Blog Article Message / Question
+export async function submitBlogMessage(prevState, formData) {
+  try {
+    const blog_slug = String(formData.get("blog_slug") || "").trim();
+    const blog_title = String(formData.get("blog_title") || "").trim();
+    const name = String(formData.get("name") || "").trim();
+    const company = String(formData.get("company") || "").trim() || null;
+    const email = String(formData.get("email") || "").trim();
+    const message = String(formData.get("message") || "").trim();
+
+    if (!blog_slug || !blog_title || !name || !email || !message) {
+      return { success: false, error: "Please fill in all required fields." };
+    }
+
+    await saveBlogMessage({
+      blog_slug,
+      blog_title,
+      name,
+      company,
+      email,
+      message,
+      status: "unread"
+    });
+
+    revalidatePath("/admin/blog");
+    return { success: true, message: "Thank you! Your message has been received. Our team will respond to your email shortly." };
+  } catch (err) {
+    console.error("Error submitting blog message:", err);
+    return { success: false, error: "Could not send your message. Please try again or use our Contact page." };
   }
 }
 
@@ -484,6 +517,19 @@ export async function deleteBlogPostAction(id) {
   } catch (err) {
     console.error("Error deleting blog post:", err);
     return { success: false, error: err.message || "Failed to delete blog post." };
+  }
+}
+
+// Update Blog Message Status
+export async function updateBlogMessageStatusAction(id, status) {
+  await assertAdmin();
+  try {
+    await updateBlogMessageStatus(id, status);
+    revalidatePath("/admin/blog");
+    return { success: true, message: `Message marked as ${status}.` };
+  } catch (err) {
+    console.error("Error updating blog message status:", err);
+    return { success: false, error: "Failed to update message status." };
   }
 }
 

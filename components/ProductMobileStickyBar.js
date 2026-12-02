@@ -34,7 +34,7 @@ export default function ProductMobileStickyBar({
 
   if (!isVisible) return null;
 
-  const cleanWhatsApp = (whatsappNumber || businessPhone || "+923286828006").replace(/[^0-9]/g, "");
+  const cleanWhatsApp = (whatsappNumber || businessPhone || "+923034838364").replace(/[^0-9]/g, "");
   const waUrl = `https://wa.me/${cleanWhatsApp}?text=${encodeURIComponent(`Hello Seven Spice, I would like to inquire about wholesale bulk ${productName}.`)}`;
 
   return (

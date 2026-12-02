@@ -1,12 +1,22 @@
 import Link from "next/link";
 import Image from "next/image";
 import { getBlogPosts } from "@/lib/db";
+import { buildCleanExcerpt } from "@/lib/blogSeo";
 import { Calendar, User, ArrowRight, BookOpen, Tag } from "lucide-react";
 import MobileCardCarousel from "@/components/MobileCardCarousel";
 
 export const metadata = {
-  title: "Industry Insights & Global Trade Blog",
-  description: "Read updates on spice trade logistics, crop yields, import standards, safety regulations, and wholesale purchasing playbooks."
+  title: "B2B Spice Sourcing Guides & Global Trade Blog",
+  description: "Practical B2B guides on importing spices from Pakistan, COA quality verification, export documentation, Incoterms, and bulk wholesale procurement.",
+  alternates: {
+    canonical: "/blog"
+  },
+  openGraph: {
+    title: "B2B Spice Sourcing Guides & Global Trade Blog | TheSevenSpice",
+    description: "Practical B2B guides on importing spices from Pakistan, COA quality verification, export documentation, and bulk wholesale procurement.",
+    url: "/blog",
+    type: "website"
+  }
 };
 
 export const dynamic = "force-dynamic";
@@ -34,12 +44,7 @@ export default async function BlogPage() {
       <MobileCardCarousel count={posts.length} className="mt-4 compact-cards md:grid-cols-2 lg:grid-cols-3">
         {posts.length > 0 ? (
           posts.map((post) => {
-            // Strip HTML to make excerpt
-            const plainText = post.content
-              .replace(/<[^>]+>/g, " ")
-              .replace(/\s+/g, " ")
-              .trim();
-            const excerpt = plainText.length > 150 ? plainText.substring(0, 150) + "..." : plainText;
+            const excerpt = buildCleanExcerpt(post.content, 150);
 
             const dateStr = post.published_at
               ? new Date(post.published_at).toLocaleDateString("en-US", {

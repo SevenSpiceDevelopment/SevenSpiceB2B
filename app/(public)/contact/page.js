@@ -5,17 +5,22 @@ import { cookies } from "next/headers";
 import { t } from "@/lib/translations";
 
 export const metadata = {
-  title: "Partner with Us - Wholesale Inquiries",
-  description: "Connect with our wholesale accounts team. Inquire about bulk spice supplies, customized formulations, or private label programs."
+  title: "Partner with Us - Wholesale & Sample Inquiries",
+  description: "Connect with our Karachi wholesale & export desk. Request pre-shipment spice samples, batch COA specs, or FOB/CIF bulk quotations.",
+  alternates: {
+    canonical: "/contact"
+  }
 };
 
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
-export default async function ContactPage() {
+export default async function ContactPage({ searchParams }) {
   const settings = await getSiteSettings();
   const cookieStore = cookies();
   const locale = cookieStore.get("locale")?.value || "en";
+  const inquiryType = typeof searchParams?.type === "string" ? searchParams.type.toLowerCase() : "";
+  const initialProduct = typeof searchParams?.product === "string" ? searchParams.product : "";
 
   const businessAddress = settings.business_address === "1200 Silk Road Plaza, Suite 400, Trade District, NY 10001, United States"
     ? (locale === "ur" ? "1200 سلک روڈ پلازہ، سویٹ 400، ٹریڈ ڈسٹرکٹ، نیویارک 10001، ریاستہائے متحدہ" : settings.business_address)
@@ -57,7 +62,7 @@ export default async function ContactPage() {
             <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-primary via-secondary to-primary pointer-events-none"></div>
             <div className="absolute -right-24 -top-24 h-64 w-64 rounded-full bg-secondary/10 blur-3xl pointer-events-none"></div>
             <div className="absolute inset-0 bg-subtle-pattern pointer-events-none opacity-30"></div>
-            <ContactForm locale={locale} />
+            <ContactForm locale={locale} initialType={inquiryType} initialProduct={initialProduct} />
           </div>
 
           {/* Right Column: Contact Info & Map (Takes 5 cols on desktop) */}

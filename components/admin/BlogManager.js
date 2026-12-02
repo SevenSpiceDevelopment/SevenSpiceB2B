@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { saveBlogPostAction, deleteBlogPostAction } from "@/app/actions";
+import { saveBlogPostAction, deleteBlogPostAction, updateBlogMessageStatusAction } from "@/app/actions";
 import { 
   Plus, 
   Edit, 
@@ -21,8 +21,10 @@ import {
   List
 } from "lucide-react";
 
-export default function BlogManager({ initialPosts }) {
+export default function BlogManager({ initialPosts, initialMessages = [] }) {
   const [posts, setPosts] = useState(initialPosts || []);
+  const [messages, setMessages] = useState(initialMessages || []);
+  const [activeTab, setActiveTab] = useState("articles");
   const [isFormOpen, setIsFormOpen] = useState(false);
   const [editingPost, setEditingProduct] = useState(null);
   const [imagePreview, setImagePreview] = useState(null);
@@ -163,16 +165,39 @@ export default function BlogManager({ initialPosts }) {
   return (
     <div className="space-y-6">
       {/* Header Controls */}
-      <div className="flex justify-between items-center bg-surface border border-on-surface/10 rounded-lg p-4 shadow-xs">
-        <span className="text-sm text-on-surface-variant font-mono">
-          Total published posts: <strong>{posts.length}</strong>
-        </span>
-        <button
-          onClick={openAddForm}
-          className="bg-secondary-container text-on-secondary-container font-label-md text-xs px-4 py-2.5 rounded hover:opacity-90 transition-all flex items-center gap-1.5 shadow-sm"
-        >
-          <Plus size={16} /> Add Article
-        </button>
+      <div className="flex flex-wrap justify-between items-center gap-3 bg-surface border border-on-surface/10 rounded-lg p-4 shadow-xs">
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setActiveTab("articles")}
+            className={`px-3.5 py-2 rounded text-xs font-label-md transition-colors ${
+              activeTab === "articles"
+                ? "bg-primary text-on-primary"
+                : "text-on-surface-variant hover:bg-on-surface/5"
+            }`}
+          >
+            Articles ({posts.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab("messages")}
+            className={`px-3.5 py-2 rounded text-xs font-label-md transition-colors ${
+              activeTab === "messages"
+                ? "bg-primary text-on-primary"
+                : "text-on-surface-variant hover:bg-on-surface/5"
+            }`}
+          >
+            Reader Messages ({messages.length})
+          </button>
+        </div>
+        {activeTab === "articles" && (
+          <button
+            onClick={openAddForm}
+            className="bg-secondary-container text-on-secondary-container font-label-md text-xs px-4 py-2.5 rounded hover:opacity-90 transition-all flex items-center gap-1.5 shadow-sm"
+          >
+            <Plus size={16} /> Add Article
+          </button>
+        )}
       </div>
 
       {success && (
@@ -190,6 +215,7 @@ export default function BlogManager({ initialPosts }) {
       )}
 
       {/* Blog List Grid */}
+      {activeTab === "articles" ? (
       <div className="grid grid-cols-1 gap-4">
         {posts.length > 0 ? (
           posts.map((post) => {
@@ -263,6 +289,96 @@ export default function BlogManager({ initialPosts }) {
             </div>
           )}
         </div>
+      ) : (
+        <div className="grid grid-cols-1 gap-4">
+          {messages.length > 0 ? (
+            messages.map((msg) => {
+              const msgDate = msg.created_at
+                ? new Date(msg.created_at).toLocaleDateString("en-US", {
+                    year: "numeric",
+                    month: "short",
+                    day: "numeric",
+                  })
+                : "";
+
+              return (
+                <div
+                  key={msg.id}
+                  className="bg-surface border border-on-surface/10 rounded-lg p-6 space-y-3 hover:shadow-sm transition-all"
+                >
+                  <div className="flex flex-wrap justify-between items-start gap-3">
+                    <div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="font-semibold text-primary text-sm">{msg.name}</span>
+                        {msg.company && (
+                          <span className="text-xs text-on-surface-variant">({msg.company})</span>
+                        )}
+                        <span className="text-xs text-secondary font-mono">{msg.email}</span>
+                      </div>
+                      <p className="text-xs text-on-surface-variant/75 mt-1">
+                        Article:{" "}
+                        <Link href={`/blog/${msg.blog_slug}`} target="_blank" className="text-primary hover:underline font-medium">
+                          {msg.blog_title}
+                        </Link>
+                        {msgDate ? ` • ${msgDate}` : ""}
+                      </p>
+                    </div>
+
+                    <div className="flex items-center gap-2">
+                      <span
+                        className={`px-2.5 py-1 rounded text-xs font-semibold capitalize ${
+                          msg.status === "replied"
+                            ? "bg-secondary-container text-on-secondary-container"
+                            : msg.status === "archived"
+                              ? "bg-surface-container-high text-on-surface-variant/70"
+                              : "bg-primary/10 text-primary"
+                        }`}
+                      >
+                        {msg.status || "unread"}
+                      </span>
+                      {msg.status !== "replied" && (
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            const res = await updateBlogMessageStatusAction(msg.id, "replied");
+                            if (res.success) {
+                              setMessages(messages.map((m) => (m.id === msg.id ? { ...m, status: "replied" } : m)));
+                            }
+                          }}
+                          className="px-3 py-1.5 border border-on-surface/15 rounded text-xs font-medium text-primary hover:bg-primary/5 transition-colors"
+                        >
+                          Mark Replied
+                        </button>
+                      )}
+                      {msg.status !== "archived" && (
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            const res = await updateBlogMessageStatusAction(msg.id, "archived");
+                            if (res.success) {
+                              setMessages(messages.map((m) => (m.id === msg.id ? { ...m, status: "archived" } : m)));
+                            }
+                          }}
+                          className="px-3 py-1.5 border border-on-surface/15 rounded text-xs font-medium text-on-surface-variant hover:bg-on-surface/5 transition-colors"
+                        >
+                          Archive
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                  <p className="text-sm text-on-surface-variant bg-surface-container-low p-3.5 rounded border border-on-surface/5 whitespace-pre-wrap">
+                    {msg.message}
+                  </p>
+                </div>
+              );
+            })
+          ) : (
+            <div className="text-center py-12 bg-surface border border-on-surface/10 rounded-lg font-mono text-sm text-on-surface-variant/80">
+              No reader messages yet.
+            </div>
+          )}
+        </div>
+      )}
 
       {/* Edit/Add Sliding Overlay */}
       {isFormOpen && (
@@ -338,6 +454,9 @@ export default function BlogManager({ initialPosts }) {
                     className="bg-transparent border-0 border-b border-on-surface/20 focus:ring-0 focus:border-primary px-0 py-2 font-body-md text-on-surface text-sm cursor-pointer"
                   >
                     <option value="" disabled>Select category...</option>
+                    <option value="Sourcing & Logistics">Sourcing & Logistics</option>
+                    <option value="Quality & Testing">Quality & Testing</option>
+                    <option value="Compliance & Standards">Compliance & Standards</option>
                     <option value="Industry Insights">Industry Insights</option>
                     <option value="Logistics">Logistics</option>
                     <option value="Crop Reports">Crop Reports</option>

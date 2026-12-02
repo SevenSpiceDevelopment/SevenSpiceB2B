@@ -287,30 +287,21 @@ Seven Spice provides dried methi leaves in standard 10 kg and 20 kg export carto
   }
 ];
 
+const { postsToUpsert } = require("./publish-seo-blogs");
+
 const initialBlogPosts = [
-  {
-    id: "b_spice_purity",
-    title: "How Commercial Kitchens Test Spice Purity",
-    slug: "how-commercial-kitchens-test-spice-purity",
-    content: "<p>In commercial food production, spice adulteration poses severe risks to flavor consistency and brand reputation. Artificial colors in red chilli and synthetic fillers in turmeric can ruin recipes.</p><h2>The Simple Warm Water Test for Turmeric</h2><p>Place a teaspoon of turmeric powder into a glass of warm water without stirring. Pure turmeric will settle to the bottom and leave the water clear and faintly yellow. If the water instantly turns cloudy bright yellow or orange, chemical dyes have likely been added.</p><h2>Checking Red Chilli for Added Dye</h2><p>Sprinkle a pinch of red chilli powder across a cup of water. Pure chilli floats and gradually sinks without leaving color streaks. Adulterated chilli with artificial water-soluble dye will instantly leave bright red trails in the water.</p>",
-    featured_image: "/images/turmeric_mortar.png",
-    category: "Quality & Testing",
-    tags: ["Purity", "Quality Control", "Turmeric", "Red Chilli"],
-    author: "TheSevenSpice Quality Assurance Desk",
-    is_published: true,
-    published_at: new Date().toISOString()
-  },
+  ...postsToUpsert,
   {
     id: "b_sourcing_pakistan",
-    title: "From Kunri to Khewra: Sourcing Pakistan's Finest Spices",
+    title: "From Kasur to Khewra: Sourcing Pakistan's Finest Spices & Mineral Salt",
     slug: "from-kunri-to-khewra-sourcing-pakistans-finest-spices",
-    content: "<p>Pakistan is blessed with some of the world's most fertile spice cultivation regions. Kunri in Sindh produces some of Asia's most sought-after red chillies, while Kasur in Punjab yields uniquely sweet, intensely aromatic fenugreek leaves.</p><h2>Why Direct Farm Partnerships Matter</h2><p>When B2B suppliers skip intermediary trading brokers and work directly with agricultural farming cooperatives, crops are delivered immediately following harvest. This guarantees maximum volatile oil retention, lower moisture, and genuine unadulterated quality for food processors.</p>",
+    content: "<p>Pakistan is home to distinct agricultural and mineral regions valued by commercial food manufacturers worldwide—from the ancient rock salt reserves of <a href=\"/products/himalayan-pink-salt\">Khewra in Punjab</a> to the aromatic fenugreek belt of Kasur producing shade-dried <a href=\"/products/methi-leaves\">Kasuri Methi</a>.</p><h2>Why Direct Origin Sourcing Matters</h2><p>When B2B exporters work directly with vetted regional growers and optical Sortex processing lines, crops are cleaned, graded, and sealed in moisture-barrier packaging shortly after harvest. That preserves volatile oils in <a href=\"/products/turmeric-powder\">turmeric powder</a> and <a href=\"/products/garlic-powder\">garlic powder</a> while supporting consistent batch COA compliance for international importers. For export paperwork and Incoterms guidance, read our complete <a href=\"/blog/importing-spices-from-pakistan\">Importing Spices from Pakistan: B2B Buyer's Guide</a>.</p>",
     featured_image: "/images/Methi Featured Product Image.jpg",
     category: "Sourcing & Logistics",
-    tags: ["Sourcing", "Pakistan", "Kasuri Methi", "Kunri Chilli"],
+    tags: ["Sourcing", "Pakistan", "Kasuri Methi", "Himalayan Pink Salt"],
     author: "Sourcing Director, TheSevenSpice",
     is_published: true,
-    published_at: new Date().toISOString()
+    published_at: "2026-12-01T10:00:00.000Z"
   }
 ];
 
@@ -325,10 +316,10 @@ async function seed() {
       id: "default",
       hero_title: "Premium Pakistani Spices for Global Food Manufacturers & Importers",
       hero_subtitle: "Export-quality spices, herbs, and seasoning ingredients supplied in bulk with consistent quality, competitive pricing, and worldwide container shipments.",
-      business_phone: "+92 3286828006",
+      business_phone: "+92 3034838364",
       business_email: "sales@thesevenspice.com",
-      business_address: "Plot 42, Port Qasim Industrial Area, Karachi, Pakistan",
-      whatsapp_number: "+923286828006",
+      business_address: "305 office 3rd floor civic centre, barket Market Garden town, Lahore",
+      whatsapp_number: "+923034838364",
       whatsapp_message: "Hello TheSevenSpice, I would like to inquire about wholesale bulk spices.",
       deal_headline_enabled: false,
       marquee_ticker_enabled: true

@@ -13,6 +13,12 @@ import StatsBanner from "@/components/StatsBanner";
 import HeroSection from "@/components/HeroSection";
 import CertificationsSection from "@/components/CertificationsSection";
 
+export const metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
+
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
 

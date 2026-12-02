@@ -105,7 +105,7 @@ CREATE TABLE IF NOT EXISTS site_settings (
 INSERT INTO site_settings (id, business_phone, business_email, hero_title, hero_subtitle)
 VALUES (
   'default',
-  '+92 3286828006',
+  '+92 3034838364',
   'sales@thesevenspice.com',
   'Direct-from-Origin Premium B2B Wholesale Spices & Logistics',
   'Supplying high-grade wholesale whole seeds, ground spices, and single-origin botanicals directly to commercial food manufacturers.'
@@ -136,3 +136,20 @@ CREATE POLICY "Allow full access for service role on blog_posts" ON blog_posts F
 CREATE POLICY "Allow full access for service role on inquiries" ON inquiries FOR ALL USING (true);
 CREATE POLICY "Allow full access for service role on quote_requests" ON quote_requests FOR ALL USING (true);
 CREATE POLICY "Allow full access for service role on site_settings" ON site_settings FOR ALL USING (true);
+
+-- 7. BLOG MESSAGES TABLE
+CREATE TABLE IF NOT EXISTS blog_messages (
+  id TEXT PRIMARY KEY,
+  blog_slug TEXT NOT NULL,
+  blog_title TEXT NOT NULL,
+  name TEXT NOT NULL,
+  company TEXT,
+  email TEXT NOT NULL,
+  message TEXT NOT NULL,
+  status TEXT DEFAULT 'unread',
+  created_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+ALTER TABLE blog_messages ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Allow public insert on blog_messages" ON blog_messages FOR INSERT WITH CHECK (true);
+CREATE POLICY "Allow full access for service role on blog_messages" ON blog_messages FOR ALL USING (true);

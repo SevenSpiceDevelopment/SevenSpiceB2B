@@ -1,10 +1,13 @@
-import { getBlogPosts } from "@/lib/db";
+import { getBlogPosts, getBlogMessages } from "@/lib/db";
 import BlogManager from "@/components/admin/BlogManager";
 
 export const revalidate = 0; // Disable cache for admin routes
 
 export default async function AdminBlogPage() {
-  const posts = await getBlogPosts(true); // include drafts
+  const [posts, messages] = await Promise.all([
+    getBlogPosts(true),
+    getBlogMessages()
+  ]);
 
   return (
     <div className="space-y-6">
@@ -15,7 +18,7 @@ export default async function AdminBlogPage() {
         </p>
       </div>
 
-      <BlogManager initialPosts={posts} />
+      <BlogManager initialPosts={posts} initialMessages={messages} />
     </div>
   );
 }

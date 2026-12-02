@@ -430,6 +430,75 @@ p {
   margin: 1.75rem 0;
 }
 
+.wp-content a {
+  color: #800020;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(128, 0, 32, 0.35);
+  font-weight: 500;
+  transition: color 0.18s ease, text-decoration-color 0.18s ease;
+}
+
+.wp-content a:hover {
+  color: #570013;
+  text-decoration-color: #570013;
+}
+
+.wp-content .table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border: 1px solid rgba(28, 27, 27, 0.12);
+  border-radius: 0.5rem;
+  background-color: #ffffff;
+  -webkit-overflow-scrolling: touch;
+}
+
+.wp-content table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.wp-content caption {
+  caption-side: top;
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #584141;
+  padding: 0.7rem 1rem;
+  background-color: #f6f3f2;
+  border-bottom: 1px solid rgba(28, 27, 27, 0.08);
+}
+
+.wp-content thead th {
+  background-color: #570013;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(28, 27, 27, 0.12);
+}
+
+.wp-content tbody td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(28, 27, 27, 0.08);
+  vertical-align: top;
+  color: #433939;
+}
+
+.wp-content tbody tr:nth-child(even) {
+  background-color: #fcf9f8;
+}
+
+.wp-content tbody tr:last-child td {
+  border-bottom: 0;
+}
+
 /* TipTap Editor Surface */
 .tiptap {
   outline: none;

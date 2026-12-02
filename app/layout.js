@@ -82,9 +82,51 @@ export default async function RootLayout({ children }) {
       slug: getProductSlug(p)
     }));
 
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://thesevenspice.com").replace(/\/+$/, "");
+  const sameAsLinks = [
+    settings?.social_linkedin,
+    settings?.social_instagram,
+    settings?.social_facebook,
+    settings?.social_twitter,
+    settings?.social_youtube,
+  ].filter(Boolean);
+
+  const orgSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "TheSevenSpice",
+    url: siteUrl,
+    logo: `${siteUrl}/favicon.png`,
+    email: settings?.business_email || "sales@thesevenspice.com",
+    telephone: settings?.business_phone || "+92 3034838364",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: settings?.business_address || "305 office 3rd floor civic centre, barket Market Garden town, Lahore",
+      addressLocality: "Lahore",
+      addressCountry: "PK",
+    },
+    ...(sameAsLinks.length > 0 ? { sameAs: sameAsLinks } : {}),
+  };
+
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "TheSevenSpice",
+    url: siteUrl,
+  };
+
   return (
     <html lang={locale} dir={direction} className="light scroll-smooth">
       <body className="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-primary/10 selection:text-primary">
+        {/* Organization & WebSite Structured Data */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
         {/* Google Analytics 4 (GA4) */}
         <Script
           strategy="afterInteractive"
