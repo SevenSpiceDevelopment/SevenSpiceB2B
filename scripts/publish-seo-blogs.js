@@ -27,7 +27,7 @@ const importingSpicesHtml = `<p><strong>To import spices from Pakistan</strong>,
 </ul>
 
 <h2>Why Source Spices &amp; Mineral Salt from Pakistan?</h2>
-<p>Pakistan is an established origin for culinary spices, dehydrated herbs, and unrefined mineral salt supplied to food manufacturers, seasoning blenders, wholesalers, importers, and private-label brands worldwide—most notably Khewra's ancient rock salt reserves and Punjab's aromatic fenugreek belt in Kasur.</p>
+<p>Pakistan is an established origin for culinary spices, dehydrated herbs, and unrefined mineral salt supplied to food manufacturers, seasoning blenders, wholesalers, importers, and private-label brands worldwide—most notably Khewra's ancient rock salt reserves and Punjab's aromatic fenugreek belt in Kasur. For a region-by-region overview with harvest seasons and origin-specific quality risks, read <a href="/blog/from-kunri-to-khewra-sourcing-pakistans-finest-spices">From Kunri to Khewra: Sourcing Pakistan's Finest Spices</a>.</p>
 <p>TheSevenSpice supplies B2B buyers across four core export product lines:</p>
 <ul>
   <li><a href="/products/turmeric-powder"><strong>Turmeric Powder (Haldi):</strong></a> Slow-milled <em>Curcuma longa</em> (80–100 mesh, max 8.0% moisture, 3.0%–4.5% natural curcumin, MOQ 200 kg), free from synthetic colorants or fillers.</li>
@@ -217,13 +217,200 @@ const correctedPurityHtml = `<p><strong>To verify bulk spice purity accurately</
 <p>TheSevenSpice supplies optical Sortex-cleaned, lab-verified bulk <a href="/products/turmeric-powder">turmeric powder</a>, <a href="/products/garlic-powder">garlic powder</a>, <a href="/products/methi-leaves">Kasuri methi leaves</a>, and <a href="/products/himalayan-pink-salt">Himalayan pink salt</a> with complete export documentation.</p>
 <p><a href="/contact?type=sample"><strong>Request a Sample &amp; Spec Sheet</strong></a> &nbsp;|&nbsp; <a href="/contact?type=rfq"><strong>Request a Bulk Quote (RFQ)</strong></a></p>`;
 
+const kunriToKhewraHtml = `<p><strong>Sourcing spices from Pakistan</strong> works best at origin: red chilli from Kunri in Sindh, Kasuri methi and turmeric from Kasur in Punjab, and Himalayan pink salt from the Khewra Salt Mine. Contract around each region's harvest window, require lot-level traceability, and verify every shipment against a batch Certificate of Analysis (COA).</p>
+
+<h2>Key Sourcing Terms Defined</h2>
+<ul>
+  <li><strong>Origin Sourcing:</strong> Buying directly from the growing or mining region (through vetted growers, aggregators, or processors) rather than through multiple layers of traders, so freshness, grade, and history of each lot are known.</li>
+  <li><strong>Lot Traceability:</strong> A documented link between a shipped batch code and its harvest region, processing date, cleaning line, and laboratory report.</li>
+  <li><strong>Shade-Drying:</strong> Drying leafy herbs such as methi away from direct sunlight to protect green color, chlorophyll, and volatile aroma compounds.</li>
+  <li><strong>Optical Sortex Cleaning:</strong> Camera-based sorting that rejects discolored particles, stones, stalks, and foreign matter before milling or packing.</li>
+  <li><strong>Halite:</strong> The mineral name for rock salt (sodium chloride). Himalayan pink salt is halite colored by natural trace minerals, mainly iron oxides.</li>
+  <li><strong>Mycotoxins:</strong> Toxins produced by molds (such as aflatoxins and ochratoxin A) that can develop when crops like chilli are dried or stored in warm, humid conditions.</li>
+</ul>
+
+<h2>Pakistan's Spice &amp; Mineral Salt Origin Map</h2>
+<p>Pakistan's spice trade is shaped by sharp regional differences. The hot, irrigated plains of lower Sindh suit chilli. Central Punjab's fertile soils and cool winters suit fenugreek and turmeric. The Salt Range holds some of the world's largest rock salt deposits. The table below shows where each product comes from and when it is available.</p>
+<div class="table-responsive" role="region" aria-label="Pakistan spice and salt origin regions" tabindex="0">
+  <table>
+    <caption>Major Pakistani spice and mineral salt origins for B2B buyers</caption>
+    <thead>
+      <tr>
+        <th scope="col">Origin Region</th>
+        <th scope="col">Province</th>
+        <th scope="col">Product</th>
+        <th scope="col">Typical Harvest / Supply Window</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Kunri (Umerkot District)</strong></td>
+        <td>Sindh</td>
+        <td>Dried red chilli (whole, stemless, crushed, powder)</td>
+        <td>Picking and drying from roughly October to January</td>
+      </tr>
+      <tr>
+        <td><strong>Kasur</strong></td>
+        <td>Punjab</td>
+        <td><a href="/products/methi-leaves">Kasuri methi (dried fenugreek leaves)</a></td>
+        <td>Winter-to-spring cuttings, roughly December to March</td>
+      </tr>
+      <tr>
+        <td><strong>Kasur &amp; Central Punjab</strong></td>
+        <td>Punjab</td>
+        <td><a href="/products/turmeric-powder">Turmeric fingers and turmeric powder</a></td>
+        <td>Rhizomes lifted roughly January to March, then cured, dried, and milled year-round</td>
+      </tr>
+      <tr>
+        <td><strong>Punjab &amp; Khyber Pakhtunkhwa</strong></td>
+        <td>Multiple</td>
+        <td><a href="/products/garlic-powder">Garlic (for dehydrated garlic powder)</a></td>
+        <td>Bulbs harvested in spring, roughly April to May, then dehydrated and milled</td>
+      </tr>
+      <tr>
+        <td><strong>Khewra (Jhelum District, Salt Range)</strong></td>
+        <td>Punjab</td>
+        <td><a href="/products/himalayan-pink-salt">Himalayan pink salt</a> (fine, coarse, bulk)</td>
+        <td>Mined year-round—no seasonal constraint</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p>Harvest windows shift with weather each year, so treat them as planning guides and confirm current-crop availability in your quotation.</p>
+
+<h2>Kunri, Sindh: Pakistan's Red Chilli Capital</h2>
+<p>Kunri is a market town in Sindh's Umerkot District. It is widely known as the chilli capital of Pakistan and hosts one of the largest dried red chilli markets in Asia. Sindh grows the large majority of the country's chilli, and much of it is traded, graded, and dried in Kunri.</p>
+<h3>What Makes Kunri Chilli Distinct</h3>
+<p>The region is known for local varieties such as the round, deep-red <em>Dandicut</em> and the long-podded <em>Longi</em> types, valued for bright natural color and a balanced, pungent heat that suits curry blends, chilli flakes, sauces, and snack seasonings.</p>
+<h3>What Buyers Should Watch</h3>
+<p>Much of the crop is traditionally sun-dried in open fields, and this is where most quality risk enters. If pods dry slowly or are stored damp, mold can produce aflatoxins and ochratoxin A. Both are regulated in chilli by the EU and many other markets. Buyers should:</p>
+<ul>
+  <li>Require mycotoxin results on every chilli COA.</li>
+  <li>Prefer lots dried on raised or covered surfaces.</li>
+  <li>Screen ground chilli for illegal Sudan dyes.</li>
+</ul>
+<p><em>Note: red chilli is not part of TheSevenSpice's standard catalog. Volume inquiries for Kunri chilli can be discussed with our <a href="/contact?type=rfq">export desk</a>.</em></p>
+
+<h2>Kasur, Punjab: Kasuri Methi &amp; Turmeric</h2>
+<h3>Kasuri Methi (Dried Fenugreek Leaves)</h3>
+<p>Kasur, a district bordering Lahore, gives Kasuri methi its name. Fenugreek (<em>Trigonella foenum-graecum</em>) is sown here in autumn and cut several times through the cool winter months. The leaves have an intense, bittersweet aroma prized in butter chicken, dal makhani, curry pastes, and flatbreads worldwide.</p>
+<p>Quality depends on post-harvest handling: leaves should be shade-dried soon after cutting, then screened to remove stalks, yellowed foliage, and field sand. Our <a href="/products/methi-leaves">Kasuri methi leaves</a> are shade-dried and multi-stage cleaned to a maximum of 7.0% moisture and less than 0.5% foreign matter.</p>
+<h3>Turmeric</h3>
+<p>Central Punjab, including Kasur, is also one of Pakistan's main turmeric-growing areas. Rhizomes of <em>Curcuma longa</em> are planted in spring and lifted after roughly eight to ten months, then boiled, dried, and polished into fingers before milling. Our <a href="/products/turmeric-powder">turmeric powder</a> is slow-milled to 80–100 mesh with 3.0%–4.5% natural curcumin and a maximum of 8.0% moisture.</p>
+
+<h2>Khewra, Punjab: Himalayan Pink Salt</h2>
+<p>The Khewra Salt Mine in Jhelum District is among the largest and oldest salt mines in the world, with mining recorded for centuries. It is operated by the state-owned Pakistan Mineral Development Corporation (PMDC). Its rock salt formed from the evaporation of ancient seas and was later folded into the Salt Range.</p>
+<h3>Is "Himalayan" Pink Salt Really from the Himalayas?</h3>
+<p>"Himalayan pink salt" is a trade name. The salt is mined in the Salt Range of Punjab, a range of hills well south of the Himalayas proper. Buyers should look for origin documentation that names the Salt Range or a specific mine such as Khewra, rather than the trade name alone.</p>
+<p>Our <a href="/products/himalayan-pink-salt">Himalayan pink salt</a> is unrefined, food-grade halite from Khewra with 98.5%–99.2% NaCl, supplied in fine (0.2–0.8 mm) and coarse (2.0–5.0 mm) grades in 25/50 kg bags or 1 MT jumbo bags. Because salt is mined rather than harvested, it is the easiest Pakistani product to contract year-round.</p>
+
+<h2>Garlic: Spring Harvest for Dehydrated Powder</h2>
+<p>Garlic is grown across Punjab and Khyber Pakhtunkhwa and harvested in spring. For B2B buyers, the key quality points are low moisture to prevent caking, cleaning before milling, and microbiological testing. Our <a href="/products/garlic-powder">garlic powder</a> is milled to 80–100 mesh with a maximum of 6.0% moisture and packed in vacuum-sealed aluminum foil liners.</p>
+
+<h2>Quality Risks by Origin and How to Control Them</h2>
+<div class="table-responsive" role="region" aria-label="Origin-specific quality risks and controls" tabindex="0">
+  <table>
+    <caption>Typical quality risks for each Pakistani origin and the COA checks that address them</caption>
+    <thead>
+      <tr>
+        <th scope="col">Product &amp; Origin</th>
+        <th scope="col">Main Risk</th>
+        <th scope="col">What to Require on the COA</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Red chilli (Kunri)</strong></td>
+        <td>Mold from slow open-field drying; illegal dyes in ground product</td>
+        <td>Aflatoxins (B1 and total), ochratoxin A, Sudan dye screening, moisture</td>
+      </tr>
+      <tr>
+        <td><strong>Kasuri methi (Kasur)</strong></td>
+        <td>Stalks, sand, yellowed leaves; artificial green coloring</td>
+        <td>Foreign matter, acid-insoluble ash, moisture, color and dye checks</td>
+      </tr>
+      <tr>
+        <td><strong>Turmeric (Punjab)</strong></td>
+        <td>Synthetic dyes or lead-based colorants; soil contamination</td>
+        <td>Curcumin %, lead and heavy metals, Metanil yellow screening, acid-insoluble ash</td>
+      </tr>
+      <tr>
+        <td><strong>Garlic powder</strong></td>
+        <td>Caking from moisture pickup; microbial load</td>
+        <td>Moisture, Total Plate Count, Yeast &amp; Mold, <em>Salmonella</em> absence</td>
+      </tr>
+      <tr>
+        <td><strong>Pink salt (Khewra)</strong></td>
+        <td>Insoluble rock fragments; inconsistent grain size</td>
+        <td>NaCl %, water-insoluble matter, particle size distribution, moisture</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p>For a detailed comparison of quick intake checks and accredited laboratory testing, read our guide on <a href="/blog/how-commercial-kitchens-test-spice-purity">Spice Purity Screening vs. Accredited Lab COA Testing</a>.</p>
+
+<h2>How Sourcing Spices from Pakistan Works: Farm to Port</h2>
+<h3>1. Region Selection &amp; Grower Vetting</h3>
+<p>The exporter selects growers or mines in the recognized origin region and checks drying, storage, and handling practices before the season begins.</p>
+<h3>2. Harvest-Aligned Procurement</h3>
+<p>Raw material is bought close to harvest, when quality is highest and freshest crop is available, rather than from long-stored trader stock.</p>
+<h3>3. Cleaning, Sorting &amp; Processing</h3>
+<p>Lots are de-stoned, machine-cleaned, optically sorted, and metal-detected, then milled or graded to the agreed mesh or crystal size.</p>
+<h3>4. Batch Testing &amp; Lot Coding</h3>
+<p>Each lot receives a batch code linked to its region and processing date, and is tested against the agreed specification before release.</p>
+<h3>5. Export Packing &amp; Dispatch</h3>
+<p>Goods are packed in moisture-barrier export packaging and shipped from Karachi Port or Port Qasim. For the full paperwork, Incoterms, and customs process, see our <a href="/blog/importing-spices-from-pakistan">Importing Spices from Pakistan: B2B Buyer's Guide</a>.</p>
+
+<h2>Why Direct Origin Sourcing Benefits B2B Buyers</h2>
+<ul>
+  <li><strong>Fresher crop:</strong> Shorter time from field to sealed pack helps preserve volatile oils and color.</li>
+  <li><strong>Consistent grades:</strong> Buying from known regions and processors reduces lot-to-lot variation in color, heat, and aroma.</li>
+  <li><strong>Traceability for audits:</strong> Lot codes linked to region and lab results support HACCP, BRCGS, and customer audits.</li>
+  <li><strong>Lower adulteration risk:</strong> Fewer intermediaries means fewer points where product can be mixed, re-dyed, or substituted.</li>
+  <li><strong>Fair grower returns:</strong> Direct relationships support long-term supply stability from the same farms each season.</li>
+</ul>
+<p>Learn more about our farm partnerships, optical Sortex cleaning, and Halal/HACCP standards on our <a href="/about">About &amp; Quality Governance</a> page.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Which regions of Pakistan produce the best spices?</h3>
+<p>Kunri in Sindh is Pakistan's best-known red chilli region, Kasur in Punjab is the origin of Kasuri methi and an important turmeric area, and the Khewra Salt Mine in Punjab's Salt Range is the leading source of Himalayan pink salt. Garlic is grown across Punjab and Khyber Pakhtunkhwa.</p>
+
+<h3>Is Himalayan pink salt actually from the Himalayas?</h3>
+<p>No. "Himalayan pink salt" is a trade name. The salt is mined in the Salt Range of Punjab, Pakistan—most notably at the Khewra Salt Mine—which lies well south of the Himalayas. Its pink color comes from natural trace minerals, mainly iron oxides.</p>
+
+<h3>Why is Kunri famous for red chilli?</h3>
+<p>Kunri, in Sindh's Umerkot District, sits in a hot, irrigated chilli-growing belt and hosts one of Asia's largest dried red chilli markets. It is known for varieties such as Dandicut and Longi, valued for deep red color and balanced heat.</p>
+
+<h3>What is Kasuri methi?</h3>
+<p>Kasuri methi is dried fenugreek leaf named after Kasur, Punjab, where it has long been grown. Shade-dried Kasuri methi is valued for its strong, bittersweet aroma in curries, gravies, and flatbreads.</p>
+
+<h3>When is the best time to buy spices from Pakistan?</h3>
+<p>Contract close to each crop's harvest: red chilli from roughly October to January, Kasuri methi from about December to March, turmeric from about January to March, and garlic in spring. Himalayan pink salt is mined year-round, so it can be ordered at any time.</p>
+
+<h3>How can I verify that spices really come from a specific Pakistani region?</h3>
+<p>Ask for lot-level traceability linking the batch code to its harvest region and processing date, a Certificate of Origin from a Pakistani Chamber of Commerce, and a batch COA. For pink salt, ask for documentation naming the mine or Salt Range origin.</p>
+
+<h2>References</h2>
+<ol>
+  <li>Pakistan Mineral Development Corporation (PMDC) — Khewra Salt Mine (<a href="https://www.pmdc.gov.pk" target="_blank" rel="noopener noreferrer">pmdc.gov.pk</a>)</li>
+  <li>Ministry of National Food Security &amp; Research, Pakistan — Agricultural Statistics of Pakistan</li>
+  <li>Commission Regulation (EU) 2023/915 — Maximum Levels for Certain Contaminants in Food, including Mycotoxins in Spices</li>
+  <li>American Spice Trade Association (ASTA) — Cleanliness Specifications for Spices, Seeds, and Herbs</li>
+  <li>Codex Alimentarius Commission (FAO/WHO) — Code of Hygienic Practice for Low-Moisture Foods</li>
+</ol>
+
+<h2>Source Directly from Pakistan's Origin Regions</h2>
+<p>For B2B buyers sourcing spices from Pakistan, TheSevenSpice supplies origin-traceable <a href="/products/methi-leaves">Kasuri methi leaves</a>, <a href="/products/turmeric-powder">turmeric powder</a>, <a href="/products/garlic-powder">garlic powder</a>, and Khewra <a href="/products/himalayan-pink-salt">Himalayan pink salt</a> with batch COAs, phytosanitary documents, and FOB/CIF quotations from Karachi. Browse the full <a href="/products">Wholesale Product Catalog</a>.</p>
+<p><a href="/contact?type=sample"><strong>Request a Pre-Shipment Sample</strong></a> &nbsp;|&nbsp; <a href="/contact?type=rfq"><strong>Request a Bulk Quote (RFQ)</strong></a></p>`;
+
 const postsToUpsert = [
   {
     id: "b_importing_pakistan",
     title: "Importing Spices from Pakistan: A B2B Buyer's Guide",
     slug: "importing-spices-from-pakistan",
     content: importingSpicesHtml,
-    featured_image: "/images/turmeric_mortar.png",
+    featured_image: "https://qmeasimwncgqfuicmddf.supabase.co/storage/v1/object/public/media/blog/1796220219883_pffcfbhru.jpeg",
     category: "Sourcing & Logistics",
     tags: [
       "importing spices from Pakistan",
@@ -241,7 +428,7 @@ const postsToUpsert = [
     title: "How to Verify Spice Purity: Screening Checks vs. Accredited Lab COA Testing",
     slug: "how-commercial-kitchens-test-spice-purity",
     content: correctedPurityHtml,
-    featured_image: "/images/turmeric_mortar.png",
+    featured_image: "https://qmeasimwncgqfuicmddf.supabase.co/storage/v1/object/public/media/blog/1796220184227_ia4fcb6rm.jpeg",
     category: "Quality & Testing",
     tags: [
       "how to verify spice purity",
@@ -253,12 +440,40 @@ const postsToUpsert = [
     author: "TheSevenSpice Quality Assurance Desk",
     is_published: true,
     published_at: "2026-12-02T10:00:00.000Z"
+  },
+  {
+    id: "b_sourcing_pakistan",
+    title: "From Kunri to Khewra: Sourcing Pakistan's Finest Spices",
+    slug: "from-kunri-to-khewra-sourcing-pakistans-finest-spices",
+    content: kunriToKhewraHtml,
+    featured_image: "https://qmeasimwncgqfuicmddf.supabase.co/storage/v1/object/public/media/blog/1796220200483_oqoyoeq4f.jpeg",
+    category: "Sourcing & Logistics",
+    tags: [
+      "sourcing spices from Pakistan",
+      "Kunri red chilli",
+      "Kasuri methi",
+      "Khewra pink salt",
+      "Pakistan spice regions"
+    ],
+    author: "Sourcing Director, TheSevenSpice",
+    is_published: true,
+    published_at: "2026-12-01T10:00:00.000Z"
   }
 ];
 
 async function run() {
   console.log("Upserting SEO + AEO blog posts to Supabase...");
   for (const post of postsToUpsert) {
+    // Never overwrite a featured image or publish date already set in the Admin panel.
+    const { data: existing } = await supabase
+      .from("blog_posts")
+      .select("featured_image, published_at")
+      .eq("slug", post.slug)
+      .maybeSingle();
+    if (existing) {
+      if (existing.featured_image) post.featured_image = existing.featured_image;
+      if (existing.published_at) post.published_at = existing.published_at;
+    }
     const { error } = await supabase.from("blog_posts").upsert(post, { onConflict: "slug" });
     if (error) {
       // Fallback to primary key upsert if slug constraint differs

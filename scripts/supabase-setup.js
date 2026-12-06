@@ -290,19 +290,7 @@ Seven Spice provides dried methi leaves in standard 10 kg and 20 kg export carto
 const { postsToUpsert } = require("./publish-seo-blogs");
 
 const initialBlogPosts = [
-  ...postsToUpsert,
-  {
-    id: "b_sourcing_pakistan",
-    title: "From Kasur to Khewra: Sourcing Pakistan's Finest Spices & Mineral Salt",
-    slug: "from-kunri-to-khewra-sourcing-pakistans-finest-spices",
-    content: "<p>Pakistan is home to distinct agricultural and mineral regions valued by commercial food manufacturers worldwide—from the ancient rock salt reserves of <a href=\"/products/himalayan-pink-salt\">Khewra in Punjab</a> to the aromatic fenugreek belt of Kasur producing shade-dried <a href=\"/products/methi-leaves\">Kasuri Methi</a>.</p><h2>Why Direct Origin Sourcing Matters</h2><p>When B2B exporters work directly with vetted regional growers and optical Sortex processing lines, crops are cleaned, graded, and sealed in moisture-barrier packaging shortly after harvest. That preserves volatile oils in <a href=\"/products/turmeric-powder\">turmeric powder</a> and <a href=\"/products/garlic-powder\">garlic powder</a> while supporting consistent batch COA compliance for international importers. For export paperwork and Incoterms guidance, read our complete <a href=\"/blog/importing-spices-from-pakistan\">Importing Spices from Pakistan: B2B Buyer's Guide</a>.</p>",
-    featured_image: "/images/Methi Featured Product Image.jpg",
-    category: "Sourcing & Logistics",
-    tags: ["Sourcing", "Pakistan", "Kasuri Methi", "Himalayan Pink Salt"],
-    author: "Sourcing Director, TheSevenSpice",
-    is_published: true,
-    published_at: "2026-12-01T10:00:00.000Z"
-  }
+  ...postsToUpsert
 ];
 
 async function seed() {

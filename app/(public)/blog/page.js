@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { getBlogPosts } from "@/lib/db";
-import { buildCleanExcerpt } from "@/lib/blogSeo";
+import { buildCleanExcerpt, BLOG_SEO_REGISTRY } from "@/lib/blogSeo";
 import { Calendar, User, ArrowRight, BookOpen, Tag } from "lucide-react";
 import MobileCardCarousel from "@/components/MobileCardCarousel";
 
@@ -67,7 +67,7 @@ export default async function BlogPage() {
                       <div className="relative w-full aspect-[16/10] rounded-xl sm:rounded-2xl overflow-hidden bg-surface-container-high/40 flex items-center justify-center">
                         <Image
                           src={post.featured_image || "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&q=80&w=800"}
-                          alt={post.title || "Blog post"}
+                          alt={BLOG_SEO_REGISTRY[post.slug]?.featuredImageAlt || post.title || "Blog post"}
                           fill
                           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                           quality={90}

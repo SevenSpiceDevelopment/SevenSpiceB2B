@@ -42,7 +42,7 @@ export async function generateMetadata({ params }) {
       images: [
         {
           url: ogImage,
-          alt: post.title,
+          alt: seo.featuredImageAlt,
         },
       ],
     },
@@ -261,7 +261,7 @@ export default async function BlogPostPage({ params }) {
           <div className="relative w-full aspect-[16/9] rounded-lg border border-on-surface/10 overflow-hidden shadow-md bg-surface-container">
             <Image
               src={post.featured_image}
-              alt={post.title || "Featured image"}
+              alt={seo.featuredImageAlt || "Featured image"}
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 896px"
