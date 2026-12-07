@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getBlogPostBySlug as dbGetBlogPostBySlug, getBlogPosts } from "@/lib/db";
-import { getBlogSeoMeta } from "@/lib/blogSeo";
+import { getBlogSeoMeta, addTableDataLabels } from "@/lib/blogSeo";
 import BlogMessageForm from "@/components/BlogMessageForm";
 import { Calendar, User, ArrowLeft, Tag, ShieldCheck, ChevronRight } from "lucide-react";
 import { cache } from "react";
@@ -278,7 +278,7 @@ export default async function BlogPostPage({ params }) {
         <article className="lg:col-span-8 flex flex-col gap-6 min-w-0">
           <div
             className="wp-content max-w-none break-words"
-            dangerouslySetInnerHTML={{ __html: post.content }}
+            dangerouslySetInnerHTML={{ __html: addTableDataLabels(post.content) }}
           />
 
           {/* Tags */}

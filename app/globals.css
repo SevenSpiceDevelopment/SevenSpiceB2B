@@ -499,6 +499,104 @@ p {
   border-bottom: 0;
 }
 
+/* The article wrapper uses .break-words (word-break: break-word), which lets table
+   columns shrink below one word and split words like "Pun-jab". Reset it in tables. */
+.wp-content th,
+.wp-content td {
+  word-break: normal;
+  overflow-wrap: normal;
+  hyphens: manual;
+}
+
+.wp-content tbody td:first-child {
+  min-width: 8.5rem;
+}
+
+/* Mobile: render each table row as a stacked card with its column label. */
+@media (max-width: 640px) {
+  .wp-content .table-responsive {
+    overflow-x: visible;
+    border: 0;
+    border-radius: 0;
+    background-color: transparent;
+  }
+
+  .wp-content table,
+  .wp-content tbody,
+  .wp-content tr,
+  .wp-content td {
+    display: block;
+    width: 100%;
+  }
+
+  .wp-content table {
+    min-width: 0;
+    font-size: 0.88rem;
+  }
+
+  .wp-content caption {
+    display: block;
+    padding: 0 0 0.6rem;
+    background-color: transparent;
+    border-bottom: 0;
+  }
+
+  /* Keep headers available to screen readers while hiding them visually */
+  .wp-content thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  /* Header rows placed inside tbody (e.g. editor-made tables) are hidden too */
+  .wp-content tbody tr:has(> th):not(:has(> td)) {
+    display: none;
+  }
+
+  .wp-content tbody tr {
+    margin-bottom: 0.85rem;
+    border: 1px solid rgba(28, 27, 27, 0.12);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    background-color: #ffffff;
+  }
+
+  .wp-content tbody tr:nth-child(even) {
+    background-color: #ffffff;
+  }
+
+  .wp-content tbody td,
+  .wp-content tbody tr:last-child td {
+    min-width: 0;
+    padding: 0.6rem 0.9rem;
+    border-bottom: 1px solid rgba(28, 27, 27, 0.08);
+  }
+
+  .wp-content tbody tr td:last-child {
+    border-bottom: 0;
+  }
+
+  .wp-content tbody td:first-child {
+    background-color: #f6f3f2;
+    color: #570013;
+    font-weight: 600;
+  }
+
+  .wp-content tbody td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 0.15rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #8b6b5c;
+  }
+}
+
 /* TipTap Editor Surface */
 .tiptap {
   outline: none;
