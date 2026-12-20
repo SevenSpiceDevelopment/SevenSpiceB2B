@@ -120,7 +120,16 @@ export default async function BlogPostPage({ params }) {
       name: post.author || "TheSevenSpice Export Desk",
       url: SITE_URL,
     },
-    ...(seo.reviewer
+    ...(seo.reviewerPerson
+      ? {
+          reviewedBy: {
+            "@type": "Person",
+            name: seo.reviewerPerson.name,
+            jobTitle: seo.reviewerPerson.jobTitle,
+            worksFor: { "@type": "Organization", name: "TheSevenSpice", url: SITE_URL },
+          },
+        }
+      : seo.reviewer
       ? {
           reviewedBy: {
             "@type": "Organization",
@@ -246,9 +255,9 @@ export default async function BlogPostPage({ params }) {
             <span className="flex items-center gap-2">
               <User size={15} className="text-secondary shrink-0" /> {post.author}
             </span>
-            {seo.reviewer && (
+            {(seo.reviewerPerson || seo.reviewer) && (
               <span className="flex items-center gap-2 text-xs bg-surface-container px-2.5 py-1 rounded border border-on-surface/10">
-                <ShieldCheck size={14} className="text-secondary shrink-0" /> Reviewed by: {seo.reviewer}
+                <ShieldCheck size={14} className="text-secondary shrink-0" /> Reviewed by: {seo.reviewerPerson ? `${seo.reviewerPerson.name}, ${seo.reviewerPerson.jobTitle}` : seo.reviewer}
               </span>
             )}
           </div>
