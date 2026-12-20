@@ -711,7 +711,7 @@ const postsToUpsert = [
     title: "Aflatoxin in Red Chilli: EU & US Limits, Testing and What to Ask Your Supplier",
     slug: "aflatoxin-in-red-chilli-limits-testing-guide",
     content: aflatoxinChilliHtml,
-    featured_image: null,
+    featured_image: "https://qmeasimwncgqfuicmddf.supabase.co/storage/v1/object/public/media/blog/aflatoxin/aflatoxin-red-chilli-featured.webp",
     category: "Quality & Testing",
     tags: [
       "aflatoxin in red chilli",
