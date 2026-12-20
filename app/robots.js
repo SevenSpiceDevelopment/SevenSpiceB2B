@@ -1,5 +1,5 @@
 export default function robots() {
-  const baseUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://thesevenspice.com").replace(/\/+$/, "");
+  const baseUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.thesevenspice.com").replace(/\/+$/, "");
 
   const disallowPrivate = ["/admin/", "/api/"];
 

@@ -10,7 +10,7 @@ import { cache } from "react";
 // Cache database queries across metadata generation and page rendering
 const getBlogPostBySlug = cache(dbGetBlogPostBySlug);
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://thesevenspice.com").replace(/\/+$/, "");
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.thesevenspice.com").replace(/\/+$/, "");
 
 export async function generateMetadata({ params }) {
   const post = await getBlogPostBySlug(params.slug);

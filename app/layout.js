@@ -20,7 +20,7 @@ export const metadata = {
     template: "%s | TheSevenSpice"
   },
   description: "Direct-from-source bulk spices, custom blending, and international wholesale solutions for gourmet retailers, food manufacturers, and distributors.",
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://thesevenspice.com"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.thesevenspice.com"),
   verification: {
     google: "f9fm4urE0EURH8vtPZTz6KroBKZ0FWp3UN8sbGwOXSA",
   },
@@ -82,7 +82,7 @@ export default async function RootLayout({ children }) {
       slug: getProductSlug(p)
     }));
 
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://thesevenspice.com").replace(/\/+$/, "");
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.thesevenspice.com").replace(/\/+$/, "");
   const sameAsLinks = [
     settings?.social_linkedin,
     settings?.social_instagram,
