@@ -285,7 +285,7 @@ const kunriToKhewraHtml = `<p><strong>Sourcing spices from Pakistan</strong> wor
 <h3>What Buyers Should Watch</h3>
 <p>Much of the crop is traditionally sun-dried in open fields, and this is where most quality risk enters. If pods dry slowly or are stored damp, mold can produce aflatoxins and ochratoxin A. Both are regulated in chilli by the EU and many other markets. Buyers should:</p>
 <ul>
-  <li>Require mycotoxin results on every chilli COA.</li>
+  <li>Require mycotoxin results on every chilli COA (see our guide to <a href="/blog/aflatoxin-in-red-chilli-limits-testing-guide">aflatoxin in red chilli: limits and testing</a>).</li>
   <li>Prefer lots dried on raised or covered surfaces.</li>
   <li>Screen ground chilli for illegal Sudan dyes.</li>
 </ul>
@@ -404,6 +404,253 @@ const kunriToKhewraHtml = `<p><strong>Sourcing spices from Pakistan</strong> wor
 <p>For B2B buyers sourcing spices from Pakistan, TheSevenSpice supplies origin-traceable <a href="/products/methi-leaves">Kasuri methi leaves</a>, <a href="/products/turmeric-powder">turmeric powder</a>, <a href="/products/garlic-powder">garlic powder</a>, and Khewra <a href="/products/himalayan-pink-salt">Himalayan pink salt</a> with batch COAs, phytosanitary documents, and FOB/CIF quotations from Karachi. Browse the full <a href="/products">Wholesale Product Catalog</a>.</p>
 <p><a href="/contact?type=sample"><strong>Request a Pre-Shipment Sample</strong></a> &nbsp;|&nbsp; <a href="/contact?type=rfq"><strong>Request a Bulk Quote (RFQ)</strong></a></p>`;
 
+const aflatoxinChilliHtml = `<p><strong>Aflatoxin in red chilli</strong> is regulated tightly: the EU and UK allow a maximum of <strong>5 µg/kg of aflatoxin B1</strong> and <strong>10 µg/kg of total aflatoxins</strong> (B1 + B2 + G1 + G2) in dried chilli, chilli powder, paprika and turmeric. The US FDA uses a 20 µg/kg action level for total aflatoxins. Because contamination is patchy and cannot be cooked out, buyers protect themselves with three things: a batch Certificate of Analysis from an accredited lab, a proper sampling plan, and a supplier who controls drying and storage at origin.</p>
+
+<p>If you buy chilli or turmeric from Pakistan, India or anywhere in South Asia, this is the single test that decides whether a container clears the port or gets rejected and destroyed. This guide explains the limits in plain terms, how labs actually test for aflatoxin, how to read the numbers on a COA, and the exact questions to put to a supplier before you pay a deposit.</p>
+
+<h2>What Causes Aflatoxin in Red Chilli?</h2>
+<p>Aflatoxins are toxic compounds produced by two moulds, <em>Aspergillus flavus</em> and <em>Aspergillus parasiticus</em>. Four types matter in food: <strong>B1, B2, G1 and G2</strong>. B1 is the most toxic and is classified by the International Agency for Research on Cancer (IARC) as a Group 1 human carcinogen, which is why regulators set its limit separately from the total.</p>
+<p>Chilli is a near-perfect host. The pods are harvested in a hot climate, often dried on open ground, and stay moist for days if the weather turns. Any of the following lets mould take hold:</p>
+<ul>
+  <li><strong>Slow drying:</strong> pods that sit above roughly 10–12% moisture for too long.</li>
+  <li><strong>Soil contact:</strong> drying directly on earth, where mould spores live.</li>
+  <li><strong>Damaged pods:</strong> cracked or broken chillies absorb moisture and give mould an easy way in.</li>
+  <li><strong>Damp storage:</strong> jute bags stacked on warehouse floors through humid months.</li>
+  <li><strong>Grinding mixed lots:</strong> one mouldy batch ground into clean stock spreads the toxin through the whole lot.</li>
+</ul>
+<figure>
+  <img src="https://qmeasimwncgqfuicmddf.supabase.co/storage/v1/object/public/media/blog/aflatoxin/damaged-vs-healthy-chilli-pods.webp" alt="Healthy dried red chillies next to cracked, mouldy chilli pods that carry aflatoxin risk" width="1200" height="800" loading="lazy" decoding="async" />
+  <figcaption>Left: whole, evenly dried pods. Right: cracked, discoloured pods with mould spots, the kind that should be sorted out before grinding.</figcaption>
+</figure>
+<p>Turmeric faces a similar risk during boiling, drying and storage of the rhizomes, which is why EU law groups it with chilli under the same limit.</p>
+
+<h3>Can Aflatoxin Be Removed by Cooking or Sterilising?</h3>
+<p>No. Aflatoxins are heat-stable and survive normal cooking, roasting and steam sterilisation. Steam treatment kills microbes such as <em>Salmonella</em>, but it does not reduce aflatoxin already in the product. The only practical controls are prevention at the farm and drying yard, and removing damaged or discoloured pods before grinding.</p>
+
+<h2>Aflatoxin Limits for Chilli and Spices by Market</h2>
+<p>Limits differ by destination, so always design your specification around the strictest market you plan to sell into.</p>
+<div class="table-responsive" role="region" aria-label="Aflatoxin limits for chilli and spices by market" tabindex="0">
+  <table>
+    <caption>Maximum aflatoxin levels for dried chilli and spices (µg/kg = parts per billion)</caption>
+    <thead>
+      <tr>
+        <th scope="col">Market</th>
+        <th scope="col">Aflatoxin B1</th>
+        <th scope="col">Total Aflatoxins</th>
+        <th scope="col">Legal Basis</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>European Union</strong></td>
+        <td>5 µg/kg</td>
+        <td>10 µg/kg</td>
+        <td>Regulation (EU) 2023/915 (replaced Regulation (EC) No 1881/2006); applies to <em>Capsicum</em> spp., pepper, nutmeg, ginger and turmeric</td>
+      </tr>
+      <tr>
+        <td><strong>United Kingdom</strong></td>
+        <td>5 µg/kg</td>
+        <td>10 µg/kg</td>
+        <td>Retained Regulation (EC) No 1881/2006, as amended for Great Britain</td>
+      </tr>
+      <tr>
+        <td><strong>United States</strong></td>
+        <td>No separate B1 limit</td>
+        <td>20 µg/kg (action level)</td>
+        <td>FDA Compliance Policy Guide Sec. 555.400</td>
+      </tr>
+      <tr>
+        <td><strong>Japan</strong></td>
+        <td>No separate B1 limit</td>
+        <td>10 µg/kg</td>
+        <td>Food Sanitation Act standard for total aflatoxins in all foods</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p>For chilli, the EU also limits <strong>ochratoxin A</strong>, another mould toxin, at 20 µg/kg for dried <em>Capsicum</em> products. A good chilli COA reports both aflatoxins and ochratoxin A.</p>
+<p><em>Regulations change. Check the current consolidated text on EUR-Lex or your national food authority's website before you fix contract specifications.</em></p>
+
+<h3>Aflatoxin in Red Chilli from Pakistan: Why It Faces Extra Scrutiny</h3>
+<p>Pakistani dried chilli has a documented history of aflatoxin problems. Independent studies and press reports have found ground chilli samples well above EU limits, and some European buyers have stopped sourcing from Pakistan altogether. The EU can also place products from specific countries under increased border checks through Implementing Regulation (EU) 2019/1793, so check whether your origin and product are currently listed before you ship.</p>
+<p>The picture is changing. Field projects in Kunri, Sindh, now give farmers raised drying sheets, and research bodies are trialling biological controls that crowd out toxin-producing moulds. The practical point for buyers: quality varies widely from lot to lot, so you judge each batch on its own test data, not on the country of origin. For background on the region itself, read our guide <a href="/blog/from-kunri-to-khewra-sourcing-pakistans-finest-spices">From Kunri to Khewra: Sourcing Pakistan's Finest Spices</a>.</p>
+
+<h2>How Chilli Is Tested for Aflatoxin</h2>
+<p>Testing has two parts, and most rejections come from getting the first part wrong.</p>
+
+<h3>1. Sampling: The Step Most Buyers Skip</h3>
+<p>Aflatoxin is not spread evenly. A few heavily contaminated pods can push an entire lot over the limit while most of the bag tests clean. A single scoop from the top of one bag tells you almost nothing.</p>
+<p>The EU sampling rules for mycotoxins (Implementing Regulation (EU) 2023/2782, which replaced Regulation (EC) No 401/2006) require many small incremental samples taken from across the lot, combined into one aggregate sample, then homogenised (ground and mixed) before the lab takes its test portion. Ask your supplier or inspection company to sample the same way, so your result predicts what the destination border lab will find.</p>
+
+<h3>2. Analysis: Screening Tests vs. Confirmatory Lab Methods</h3>
+<div class="table-responsive" role="region" aria-label="Aflatoxin test methods compared" tabindex="0">
+  <table>
+    <caption>Common aflatoxin test methods for spices</caption>
+    <thead>
+      <tr>
+        <th scope="col">Method</th>
+        <th scope="col">Type</th>
+        <th scope="col">Best Used For</th>
+        <th scope="col">Limitations</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Lateral flow strips</strong></td>
+        <td>Rapid screen</td>
+        <td>Quick checks at the drying yard or warehouse</td>
+        <td>Spices can interfere with the strip; not accepted as proof for export</td>
+      </tr>
+      <tr>
+        <td><strong>ELISA kits</strong></td>
+        <td>Screening</td>
+        <td>Sorting many lots cheaply before sending samples to a lab</td>
+        <td>Can give false positives or negatives in coloured matrices like chilli</td>
+      </tr>
+      <tr>
+        <td><strong>HPLC with fluorescence detection</strong> (immunoaffinity column clean-up)</td>
+        <td>Confirmatory</td>
+        <td>Official control and export COAs; reports B1, B2, G1, G2 separately</td>
+        <td>Takes longer and costs more than a screening test</td>
+      </tr>
+      <tr>
+        <td><strong>LC-MS/MS</strong></td>
+        <td>Confirmatory, multi-toxin</td>
+        <td>Testing aflatoxins and ochratoxin A in a single run</td>
+        <td>Needs a well-equipped accredited lab</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p>For export decisions, only accept results from a laboratory accredited to <strong>ISO/IEC 17025</strong> for the specific aflatoxin method, using HPLC or LC-MS/MS. Treat rapid tests as an early warning, never as your release document.</p>
+
+<h2>How to Read the Aflatoxin Section of a Spice COA</h2>
+<p>A chilli or turmeric COA can look like a wall of numbers. Below is an illustrative example of the aflatoxin and quality lines you should expect, with what each one tells you.</p>
+<div class="table-responsive" role="region" aria-label="Example chilli powder COA lines explained" tabindex="0">
+  <table>
+    <caption>Illustrative chilli powder COA lines (example values only)</caption>
+    <thead>
+      <tr>
+        <th scope="col">Parameter</th>
+        <th scope="col">Example Result</th>
+        <th scope="col">Typical Spec (EU-bound)</th>
+        <th scope="col">What to Check</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Aflatoxin B1</td>
+        <td>1.8 µg/kg</td>
+        <td>≤ 5 µg/kg</td>
+        <td>Below the limit with headroom; also check the lab's limit of quantification (LOQ)</td>
+      </tr>
+      <tr>
+        <td>Total aflatoxins (B1+B2+G1+G2)</td>
+        <td>2.6 µg/kg</td>
+        <td>≤ 10 µg/kg</td>
+        <td>Check that all four were measured, not B1 alone</td>
+      </tr>
+      <tr>
+        <td>Ochratoxin A</td>
+        <td>4.1 µg/kg</td>
+        <td>≤ 20 µg/kg</td>
+        <td>Often missing from chilli COAs; ask for it</td>
+      </tr>
+      <tr>
+        <td>Moisture</td>
+        <td>9.5%</td>
+        <td>≤ 11%</td>
+        <td>High moisture means higher mould risk during shipping</td>
+      </tr>
+      <tr>
+        <td>ASTA colour value</td>
+        <td>120</td>
+        <td>Per contract</td>
+        <td>Colour strength; method usually ASTA 20.1</td>
+      </tr>
+      <tr>
+        <td>Pungency</td>
+        <td>25,000 SHU</td>
+        <td>Per contract</td>
+        <td>Check the method version (see note below)</td>
+      </tr>
+      <tr>
+        <td>Sudan dyes I–IV</td>
+        <td>Not detected</td>
+        <td>Not detected</td>
+        <td>Illegal colourants; should always be tested in ground chilli</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p>Four things separate a trustworthy COA from a decorative one:</p>
+<ol>
+  <li><strong>The batch or lot number matches your shipment.</strong> A generic "typical analysis" sheet is not a COA.</li>
+  <li><strong>The lab is named and accredited.</strong> Look for an ISO/IEC 17025 accreditation number and check it on the accreditation body's website.</li>
+  <li><strong>The method and LOQ are stated.</strong> "Not detected" is meaningless unless you know how low the method can see.</li>
+  <li><strong>The result leaves headroom.</strong> A result of 4.8 µg/kg B1 is technically compliant, but sampling variation means a border lab could find more than 5. Many buyers set an internal limit at half the legal maximum.</li>
+</ol>
+<p><strong>A note on SHU figures:</strong> the American Spice Trade Association (ASTA) has revised its pungency method 21.3. The updated method gives lower SHU values than the 2004 version for the same sample, and the older version is being phased out. If two suppliers quote heat levels, check that both used the same method version before you compare them.</p>
+
+<h2>What to Ask a Supplier Before You Buy</h2>
+<p>Send these questions with your enquiry. A serious exporter will answer them without hesitation, and the answers tell you more than any brochure.</p>
+<ol>
+  <li>Can you share a recent batch COA for aflatoxin B1, total aflatoxins and ochratoxin A from an ISO/IEC 17025-accredited lab?</li>
+  <li>Which method does the lab use (HPLC or LC-MS/MS), and what is its LOQ?</li>
+  <li>How is the lot sampled before testing, and by whom?</li>
+  <li>How is the crop dried: on raised sheets, on concrete or on bare soil? How long does it take to reach safe moisture?</li>
+  <li>How do you sort out damaged, discoloured or mouldy pods before grinding?</li>
+  <li>How is stock stored before export (pallets, ventilation, humidity control)?</li>
+  <li>Will you accept a pre-shipment inspection and independent re-test by a third party of my choice?</li>
+  <li>What happens contractually if the destination port rejects the lot?</li>
+</ol>
+<p>The last question matters more than people expect. Write the specification, the accepted lab and the rejection procedure into the contract, not just the email chain. Our <a href="/blog/importing-spices-from-pakistan">guide to importing spices from Pakistan</a> covers contracts, Incoterms and export documents in more detail.</p>
+
+<h2>How Aflatoxin Is Prevented at Origin</h2>
+<p>Testing finds problems; good handling prevents them. These are the controls that make the difference between a compliant lot and a rejected one:</p>
+<ul>
+  <li><strong>Timely picking</strong> of ripe pods, without leaving them on the plant through rain.</li>
+  <li><strong>Raised or covered drying</strong> on mats, sheets or concrete, away from soil, with pods turned regularly.</li>
+  <li><strong>Fast drying to safe moisture</strong>, then moisture checks before bagging.</li>
+  <li><strong>Hand and optical sorting</strong> to remove broken, spotted and discoloured pods, which carry most of the toxin.</li>
+  <li><strong>Clean, dry, ventilated storage</strong> on pallets, in lined bags and away from walls.</li>
+  <li><strong>Lot segregation and traceability</strong>, so one bad batch never gets blended into good stock.</li>
+  <li><strong>Moisture-barrier export packing</strong> and container desiccants to limit condensation at sea.</li>
+</ul>
+
+<h2>Turmeric: The Same Limit, the Same Discipline</h2>
+<p>Turmeric is covered by the same EU limits as chilli: 5 µg/kg B1 and 10 µg/kg total aflatoxins. Rhizomes that are boiled and then dried slowly can grow mould before they are milled. Our <a href="/products/turmeric-powder">turmeric powder</a> is milled from cured, dried rhizomes to a maximum of 8.0% moisture, and each export batch ships with a COA. For the wider quality picture, including adulteration checks, see <a href="/blog/how-commercial-kitchens-test-spice-purity">how to verify spice purity with lab COA testing</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>What is the EU aflatoxin limit for chilli powder?</h3>
+<p>The EU limit for dried chilli, chilli powder, cayenne and paprika is 5 µg/kg for aflatoxin B1 and 10 µg/kg for total aflatoxins (B1, B2, G1 and G2), under Regulation (EU) 2023/915. The same limits apply to turmeric, ginger, nutmeg and pepper.</p>
+<h3>What is the FDA aflatoxin limit for spices?</h3>
+<p>The US FDA applies an action level of 20 µg/kg (20 parts per billion) for total aflatoxins in human foods, including spices, under Compliance Policy Guide Sec. 555.400. Unlike the EU, it does not set a separate limit for aflatoxin B1.</p>
+<h3>Can aflatoxin be destroyed by cooking or steam sterilisation?</h3>
+<p>No. Aflatoxins are heat-stable and survive normal cooking, roasting and steam sterilisation. Steam treatment reduces bacteria but not mycotoxins. The only reliable controls are good drying and storage, and sorting out damaged pods before grinding.</p>
+<h3>Is Pakistani red chilli safe to import?</h3>
+<p>It can be, but only lot by lot. Pakistani chilli has a history of aflatoxin rejections, so buyers should demand a batch COA from an ISO/IEC 17025-accredited lab, proper sampling and evidence of controlled drying before shipment, and should check whether the EU currently applies extra border checks to the origin.</p>
+<h3>Which test is best for aflatoxin in chilli?</h3>
+<p>For export and compliance decisions, use HPLC with fluorescence detection and immunoaffinity clean-up, or LC-MS/MS, in an ISO/IEC 17025-accredited laboratory. ELISA kits and lateral flow strips are useful for quick screening but are not accepted as proof of compliance.</p>
+<h3>Why do two labs give different aflatoxin results for the same lot?</h3>
+<p>Usually because of sampling, not the lab. Aflatoxin sits in a few heavily contaminated pods, so two small samples from one lot can give very different results. Follow an official sampling plan with many incremental samples, homogenise the aggregate sample, and compare results only from labs that use the same method.</p>
+
+<h2>References</h2>
+<ol>
+  <li>Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food — EUR-Lex</li>
+  <li>Commission Implementing Regulation (EU) 2023/2782 on sampling and analysis methods for mycotoxins — EUR-Lex</li>
+  <li>Commission Implementing Regulation (EU) 2019/1793 on temporary increased official controls on certain imported foods — EUR-Lex</li>
+  <li>US FDA Compliance Policy Guide Sec. 555.400: Aflatoxins in Human Food</li>
+  <li>European Commission, Food Safety: Aflatoxins contaminant catalogue</li>
+  <li>CBI (Netherlands Ministry of Foreign Affairs): Entering the European market for dried chillies</li>
+  <li>American Spice Trade Association (ASTA): Analytical Methods Manual, Methods 20.1 and 21.3</li>
+  <li>IARC Monographs, Volume 100F: Aflatoxins</li>
+</ol>
+
+<h2>Source Tested, Traceable Spices from Pakistan</h2>
+<p>TheSevenSpice ships <a href="/products/turmeric-powder">turmeric powder</a>, <a href="/products/garlic-powder">garlic powder</a> and <a href="/products/methi-leaves">Kasuri methi leaves</a> with batch COAs and full export documents from Karachi. Red chilli is not in our standard catalog, but volume chilli enquiries with mycotoxin specifications can be discussed with our export desk. Browse the <a href="/products">Wholesale Product Catalog</a>.</p>
+<p><a href="/contact?type=sample"><strong>Request a Pre-Shipment Sample</strong></a> &nbsp;|&nbsp; <a href="/contact?type=rfq"><strong>Request a Bulk Quote (RFQ)</strong></a></p>`;
+
 const postsToUpsert = [
   {
     id: "b_importing_pakistan",
@@ -458,6 +705,24 @@ const postsToUpsert = [
     author: "Sourcing Director, TheSevenSpice",
     is_published: true,
     published_at: "2026-12-01T10:00:00.000Z"
+  },
+  {
+    id: "b_aflatoxin_chilli",
+    title: "Aflatoxin in Red Chilli: EU & US Limits, Testing and What to Ask Your Supplier",
+    slug: "aflatoxin-in-red-chilli-limits-testing-guide",
+    content: aflatoxinChilliHtml,
+    featured_image: null,
+    category: "Quality & Testing",
+    tags: [
+      "aflatoxin in red chilli",
+      "aflatoxin limit spices",
+      "spice COA",
+      "Pakistani red chilli",
+      "Food Safety"
+    ],
+    author: "TheSevenSpice Quality Assurance Desk",
+    is_published: true,
+    published_at: "2026-12-20T10:00:00.000Z"
   }
 ];
 

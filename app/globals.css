@@ -454,6 +454,25 @@ p {
   -webkit-overflow-scrolling: touch;
 }
 
+.wp-content figure {
+  margin: 1.75rem 0;
+}
+
+.wp-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+}
+
+.wp-content figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: #6b7280;
+  text-align: center;
+}
+
 .wp-content table {
   width: 100%;
   min-width: 520px;
